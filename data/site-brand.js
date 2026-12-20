@@ -19,7 +19,7 @@ const QT_PHONE_TEL = 'tel:054-281-4000';
 const KAKAO_CHANNEL_URL = 'https://pf.kakao.com/_rbxopG/chat';
 
 const SITE_URL = 'https://thequeenwedding.kr';
-const LOGO_URL = 'https://i.ibb.co/Ngw5GBKq/1.jpg';
+const LOGO_URL = '/images/og/Ngw5GBKq-1.jpg.webp';
 
 /** @deprecated use SITE_NAME_KO_FULL */
 const SITE_NAME = SITE_NAME_KO_FULL;

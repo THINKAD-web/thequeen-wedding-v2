@@ -4,16 +4,16 @@ description: "2026년 4월 30일, 위덕대학교 교직원·재학생·동문·
 date: 2026-04-30
 category: news
 slug: widuk-university-mou
-thumbnail: https://i.ibb.co/7d1B02mD/703692-403995-3017.jpg
+thumbnail: /images/hosted/7d1B02mD-703692-403995-3017.jpg.webp
 keywords: [위덕대학교, 더퀸 웨딩홀, 퀸즈테이블, 포항 웨딩홀, 대학 복지, MOU]
 draft: false
 ---
 
 2026년 4월 30일, **위덕대학교**와 포항 웨딩·컨벤션 기업 **더퀸·퀸즈테이블**(대표 장기현)이 대학 구성원 복지 증진을 위한 업무협약(MOU)을 체결했습니다. 협약식은 포항시 남구 **퀸즈테이블**에서 열렸습니다.
 
-![위덕대학교·더퀸·퀸즈테이블 업무협약식](https://i.ibb.co/7d1B02mD/703692-403995-3017.jpg)
+![위덕대학교·더퀸·퀸즈테이블 업무협약식](/images/hosted/7d1B02mD-703692-403995-3017.jpg.webp)
 
-![위덕대학교·더퀸·퀸즈테이블 복지·행사 협력 협약](https://i.ibb.co/M5h2Q8TM/2026050110543264607-l.jpg)
+![위덕대학교·더퀸·퀸즈테이블 복지·행사 협력 협약](/images/hosted/M5h2Q8TM-2026050110543264607-l.jpg.webp)
 
 ## 협약 대상
 

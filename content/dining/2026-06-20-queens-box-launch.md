@@ -4,14 +4,14 @@ description: "더퀸 퀸즈테이블이 집에서도 즐기는 프리미엄 케�
 date: 2026-06-20
 category: dining
 slug: queens-box-launch
-thumbnail: https://i.ibb.co/p6VX2yRK/31173-49678-721.jpg
+thumbnail: /images/hosted/p6VX2yRK-31173-49678-721.jpg.webp
 keywords: [퀸즈테이블, 퀸즈 박스, 포항 케이터링, 홈파티, 포항 뷔페]
 draft: false
 ---
 
 포항 **더퀸 퀸즈테이블**이 홈파티·모임·기념일을 위한 프리미엄 케이터링 서비스 **'퀸즈 박스(Queen's Box)'**를 정식 출시했습니다.
 
-![퀸즈테이블 퀸즈 박스 홈파티 케이터링](https://i.ibb.co/p6VX2yRK/31173-49678-721.jpg)
+![퀸즈테이블 퀸즈 박스 홈파티 케이터링](/images/hosted/p6VX2yRK-31173-49678-721.jpg.webp)
 
 ## 퀸즈 박스란?
 

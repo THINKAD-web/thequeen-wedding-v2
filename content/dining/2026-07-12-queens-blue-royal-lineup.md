@@ -4,14 +4,14 @@ description: "평일은 합리적인 BLUE · 주말은 프리미엄 ROYAL. 퀸�
 date: 2026-07-12
 category: dining
 slug: queens-blue-royal-lineup
-thumbnail: https://i.ibb.co/39V7X79Z/240745-467344-1316.jpg
+thumbnail: /images/hosted/39V7X79Z-240745-467344-1316.jpg.webp
 keywords: [퀸즈테이블, 퀸즈 블루, 퀸즈 로얄, 포항 뷔페, 포항 호텔뷔페, 포항 상견례, 포항 모임 장소]
 draft: true
 ---
 
 포항 **퀸즈테이블**이 요일별 라인업 이원화 운영을 시작합니다. 평일은 합리적인 **BLUE**, 주말은 프리미엄 **ROYAL**로 구성하여 한층 업그레이드된 고품격 다이닝을 완성했습니다.
 
-![퀸즈테이블 블루·로얄 신규 라인업](https://i.ibb.co/39V7X79Z/240745-467344-1316.jpg)
+![퀸즈테이블 블루·로얄 신규 라인업](/images/hosted/39V7X79Z-240745-467344-1316.jpg.webp)
 
 ## NEW LINE-UP — 요일별 라인업 이원화 운영
 

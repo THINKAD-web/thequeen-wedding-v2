@@ -4,14 +4,14 @@ description: "2026년 6월 26일, 포스코노동조합 조합원·직계가족�
 date: 2026-06-26
 category: news
 slug: posco-union-mou
-thumbnail: https://i.ibb.co/s9tsftKz/711144-412490-1045.jpg
+thumbnail: /images/hosted/s9tsftKz-711144-412490-1045.jpg.webp
 keywords: [포스코노동조합, 더퀸 웨딩홀, 퀸즈테이블, 포항 웨딩홀, 조합원 복지, MOU]
 draft: false
 ---
 
 2026년 6월 26일, **포스코노동조합**과 포항 웨딩·컨벤션 기업 **더퀸·퀸즈테이블**이 조합원 복지 향상을 위한 업무협약(MOU)을 체결했습니다.
 
-![포스코노동조합·더퀸·퀸즈테이블 업무협약식](https://i.ibb.co/s9tsftKz/711144-412490-1045.jpg)
+![포스코노동조합·더퀸·퀸즈테이블 업무협약식](/images/hosted/s9tsftKz-711144-412490-1045.jpg.webp)
 
 ## 협약 대상
 

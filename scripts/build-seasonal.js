@@ -23,7 +23,7 @@ const ROOT = path.resolve(__dirname, '..');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CACHE_PATH = path.join(ROOT, 'data', 'instagram-oembed-cache.json');
 const SITE_URL = 'https://thequeenwedding.kr';
-const LOGO_URL = 'https://i.ibb.co/kgTWvG08/2.jpg';
+const LOGO_URL = '/images/hosted/kgTWvG08-2.jpg.webp';
 
 const TYPE_LABELS = { menu: '시즌 메뉴', event: '이벤트' };
 
