@@ -4,7 +4,7 @@ description: "더퀸 웨딩홀 6층 갤럭시홀에서 열린 실제 예식 이�
 date: 2026-07-09
 category: stories
 slug: galaxy-hall-september-wedding
-thumbnail: https://i.ibb.co/qL7GTZ5G/1.jpg
+thumbnail: /images/hosted/qL7GTZ5G-1.jpg.webp
 keywords: [포항 더퀸 후기, 갤럭시홀, 포항 웨딩홀 후기, 더퀸 웨딩홀, 포항 결혼식]
 draft: false
 ---

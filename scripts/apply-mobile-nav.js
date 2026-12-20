@@ -21,8 +21,11 @@ function upgradeMobileNavHtml(html) {
   if (!out.includes('id="menuBtn"')) {
     out = out.replace(LEGACY_TEL_ONLY, renderMobileHeaderActions());
   }
-  if (!out.includes('id="menuOverlay"')) {
-    out = out.replace(/<\/header>\s*\n/, `</header>\n${renderMobileMenuOverlayStatic()}\n`);
+  const overlayBlock = renderMobileMenuOverlayStatic();
+  if (out.includes('id="menuOverlay"')) {
+    out = out.replace(/<!-- MOBILE MENU -->[\s\S]*?<\/div>\n/, `${overlayBlock}\n`);
+  } else {
+    out = out.replace(/<\/header>\s*\n/, `</header>\n${overlayBlock}\n`);
   }
   if (!out.includes('.menu-overlay')) {
     out = out.replace('</style>', `${MOBILE_MENU_STYLES}\n</style>`);

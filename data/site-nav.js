@@ -18,6 +18,8 @@ const DESKTOP_NAV_ITEMS = [
 ];
 
 const FOOTER_CORPORATE_LINKS = [
+  { href: '/reviews', label: '신랑신부 후기' },
+  { href: '/dress-show-2027', label: '2027 드레스 쇼' },
   { href: '/banquet', label: '기업·단체 연회' },
   { href: '/partners', label: '협약 안내' },
   { href: '/news/press', label: '언론보도' },
@@ -81,6 +83,7 @@ function renderMobileMenuOverlayStatic() {
   const rows = [
     mobileMenuLinkRow({ href: '/', labelEn: 'Wedding Hall', labelKo: '더퀸 웨딩' }),
     mobileMenuLinkRow({ href: '/news', labelEn: 'The Queen Stories', labelKo: '스토리' }),
+    mobileMenuLinkRow({ href: '/reviews', labelEn: 'Real Reviews', labelKo: '신랑신부 후기' }),
     mobileMenuLinkRow({ href: '/banquet', labelEn: 'Corporate', labelKo: '기업·단체 연회' }),
     mobileMenuLinkRow({
       href: '/queens-table',

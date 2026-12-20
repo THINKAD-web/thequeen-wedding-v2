@@ -4,14 +4,14 @@ description: "각 요식 분야 전문 셰프들이 만드는 포항 퀸즈테�
 date: 2026-07-10
 category: dining
 slug: queens-table-five-star
-thumbnail: https://i.ibb.co/F4M305Mf/1757469956-ADD-thumb580.jpg
+thumbnail: /images/hosted/F4M305Mf-1757469956-ADD-thumb580.jpg.webp
 keywords: [포항 뷔페, 퀸즈테이블, 포항 프리미엄뷔페, 포항 맛집, 포항 뷔페 추천]
 draft: false
 ---
 
 더퀸 웨딩홀 3층에는 포항의 외식 지형을 바꾼 공간이 있습니다. **경북 오마카세급 프리미엄 뷔페, 퀸즈테이블**입니다.
 
-![경북 첫 오마카세급 프리미엄 뷔페 퀸즈테이블](https://i.ibb.co/F4M305Mf/1757469956-ADD-thumb580.jpg)
+![경북 첫 오마카세급 프리미엄 뷔페 퀸즈테이블](/images/hosted/F4M305Mf-1757469956-ADD-thumb580.jpg.webp)
 
 ## 각 요식 분야 전문 셰프들
 

@@ -4,7 +4,7 @@ description: "D-365부터 예식 당일까지, 포항 웨딩홀 예비 부부를
 date: 2026-07-12
 category: guide
 slug: wedding-timeline
-thumbnail: https://i.ibb.co/qL7GTZ5G/1.jpg
+thumbnail: /images/hosted/qL7GTZ5G-1.jpg.webp
 keywords: [포항 웨딩홀, 포항 결혼 준비, 웨딩 체크리스트, 포항 예식장, 결혼식 타임라인]
 draft: false
 ---

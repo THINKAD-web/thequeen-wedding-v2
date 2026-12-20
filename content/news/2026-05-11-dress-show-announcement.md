@@ -4,14 +4,14 @@ description: "포항 더퀸 웨딩홀과 웨딩뮤가 2026년 5월 24일 갤럭�
 date: 2026-05-11
 category: news
 slug: dress-show-may24-announcement
-thumbnail: https://i.ibb.co/xts3RKKs/news-p-v1-20260511-69a559c04ee14a3bb25db5f3b2643154-P2.jpg
+thumbnail: /images/hosted/xts3RKKs-news-p-v1-20260511-69a559c04ee14a3bb25db5f3b2643154-P2.jpg.webp
 keywords: [포항 드레스쇼, 더퀸 웨딩홀, 웨딩뮤, 포항 웨딩드레스, 포항 웨딩 이벤트]
 draft: false
 ---
 
 포항 **더퀸 웨딩홀**과 웨딩드레스·예복 전문샵 **웨딩뮤(Wedding Mue)**가 **2026년 5월 24일(일)** 6층 갤럭시홀에서 **THE QUEEN × WEDDING MUE 2026 S/S 드레스쇼**를 개최한다고 밝혔습니다.
 
-![더퀸 웨딩홀·웨딩뮤 드레스쇼 개최 안내](https://i.ibb.co/xts3RKKs/news-p-v1-20260511-69a559c04ee14a3bb25db5f3b2643154-P2.jpg)
+![더퀸 웨딩홀·웨딩뮤 드레스쇼 개최 안내](/images/hosted/xts3RKKs-news-p-v1-20260511-69a559c04ee14a3bb25db5f3b2643154-P2.jpg.webp)
 
 ## 실제 예식 무대에서 보는 드레스
 
